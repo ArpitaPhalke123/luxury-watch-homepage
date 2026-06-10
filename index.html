@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aurelian Noir — Precision Beyond Time</title>
+    <meta
+      name="description"
+      content="Aurelian Noir is a fictional ultra-luxury watch maison concept homepage built with HTML, CSS and vanilla JavaScript for a premium frontend assignment."
+    />
+    <meta
+      name="keywords"
+      content="luxury watches, premium homepage, animated website, frontend project, watch collection"
+    />
+    <meta name="theme-color" content="#050505" />
+    <meta property="og:title" content="Aurelian Noir — Precision Beyond Time" />
+    <meta
+      property="og:description"
+      content="A premium, animated luxury watch homepage concept built for a frontend developer assignment."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="assets/hero/hero-poster.svg" />
+    <link rel="icon" type="image/svg+xml" href="assets/branding/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700;800&family=Sora:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <div class="page-loader" aria-hidden="true">
+      <div class="loader-mark">
+        <img src="assets/branding/logo-mark.svg" alt="" />
+      </div>
+      <p>Calibrating the experience</p>
+      <span class="loader-line"></span>
+    </div>
+
+    <div class="progress-bar" aria-hidden="true">
+      <span class="progress-bar__fill"></span>
+    </div>
+
+    <div class="cursor cursor--outer" aria-hidden="true"></div>
+    <div class="cursor cursor--inner" aria-hidden="true"></div>
+    <div class="page-transition" aria-hidden="true"></div>
+
+    <header class="site-header" id="top">
+      <nav class="navbar container" aria-label="Primary navigation">
+        <a class="logo" href="#home" aria-label="Aurelian Noir home">
+          <img src="assets/branding/logo-mark.svg" alt="Aurelian Noir logo mark" />
+          <span>
+            <strong>Aurelian Noir</strong>
+            <small>Haute Horology</small>
+          </span>
+        </a>
+
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="nav-panel"
+          aria-label="Open menu"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <div class="nav-panel" id="nav-panel">
+          <ul class="nav-list">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#collection">Collection</a></li>
+            <li><a href="#story">Story</a></li>
+            <li><a href="#partners">Partners</a></li>
+            <li><a href="#showcase">Showcase</a></li>
+            <li><a href="#news">News</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+
+          <div class="nav-actions">
+            <button class="icon-btn search-toggle" type="button" aria-label="Open search">
+              <i class="ri-search-2-line"></i>
+            </button>
+            <button class="theme-toggle" type="button" aria-label="Toggle color theme">
+              <i class="ri-sun-line theme-toggle__sun"></i>
+              <i class="ri-moon-clear-line theme-toggle__moon"></i>
+            </button>
+            <a class="button button--ghost" href="#contact">Concierge</a>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <div class="search-modal" aria-hidden="true">
+      <div class="search-modal__backdrop search-close"></div>
+      <div class="search-modal__dialog" role="dialog" aria-modal="true" aria-labelledby="search-title">
+        <button class="search-modal__close search-close" type="button" aria-label="Close search">
+          <i class="ri-close-large-line"></i>
+        </button>
+        <p class="eyebrow">Curated navigation</p>
+        <h2 id="search-title">Find a reference instantly</h2>
+        <form class="search-form">
+          <label class="sr-only" for="site-search">Search homepage sections</label>
+          <input
+            id="site-search"
+            type="search"
+            placeholder="Try collection, story, showcase or contact"
+            autocomplete="off"
+          />
+          <button type="submit" class="button button--primary">Go</button>
+        </form>
+        <div class="search-suggestions">
+          <a href="#collection">Collection</a>
+          <a href="#story">Story</a>
+          <a href="#showcase">Showcase</a>
+          <a href="#news">News</a>
+        </div>
+      </div>
+    </div>
+
+    <main id="main-content">
+      <section class="hero" id="home" aria-labelledby="hero-title">
+        <div class="hero__media" aria-hidden="true">
+          <video
+            class="hero__video"
+            autoplay
+            muted
+            loop
+            playsinline
+            preload="metadata"
+            poster="assets/hero/hero.jpg"
+          >
+            <source src="assets/video/hero-motion.mp4" type="video/mp4" />
+          </video>
+          <img
+            class="hero__poster"
+            src="assets/hero/hero.jpg"
+            alt=""
+            loading="eager"
+            decoding="async"
+          />
+          <div class="hero__noise"></div>
+          <div class="hero__gradient"></div>
+          <div class="hero__rings">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+        </div>
+
+        <div class="hero__spotlight"></div>
+
+        <div class="hero__content container">
+          <div class="hero__text">
+            <p class="eyebrow" data-aos="fade-up">Engineered rarity · limited allocation</p>
+            <h1 id="hero-title">Precision Beyond Time</h1>
+            <p class="hero__lead" data-aos="fade-up" data-aos-delay="120">
+              A fictional maison where skeletal mechanics, aerospace contours and collector-grade
+              finishing unite into a homepage experience designed to feel cinematic, tactile and
+              unmistakably premium.
+            </p>
+            <div class="hero__actions" data-aos="fade-up" data-aos-delay="220">
+              <a class="button button--primary" href="#collection">Explore Collection</a>
+              <a class="button button--secondary" href="#story">Discover Story</a>
+            </div>
+          </div>
+
+          <div class="hero__meta" data-aos="fade-left" data-aos-delay="300">
+            <article>
+              <strong>11</strong>
+              <span>Signature case architectures</span>
+            </article>
+            <article>
+              <strong>72H</strong>
+              <span>Power reserve across flagship calibres</span>
+            </article>
+            <article>
+              <strong>0.01</strong>
+              <span>Micron-level finishing tolerance</span>
+            </article>
+          </div>
+        </div>
+
+        <a class="hero__scroll" href="#collection" aria-label="Scroll to featured collection">
+          <span></span>
+          Scroll to explore
+        </a>
+      </section>
+
+      <section class="section collection" id="collection">
+        <div class="container">
+          <div class="section-heading" data-aos="fade-up">
+            <div>
+              <p class="eyebrow">Featured collection</p>
+              <h2>Six statements in modern horology</h2>
+            </div>
+            <p>
+              Every silhouette is designed for this concept project to communicate material depth,
+              mechanical precision and editorial-grade presentation without relying on copied brand
+              assets.
+            </p>
+          </div>
+
+          <div class="collection-grid">
+            <article class="collection-card card-tilt" data-accent="#d7b26d">
+              <figure>
+                <img src="assets/collections/watch1.jpg" alt="Obsidian Apex watch concept" loading="lazy" />
+              </figure>
+              <div class="collection-card__body">
+                <p class="collection-card__kicker">Titanium · Sapphire</p>
+                <h3>Obsidian Apex</h3>
+                <p>
+                  Angular bridges, smoked sapphire layers and a stealth-tone chassis tuned for nightfall.
+                </p>
+                <a href="#showcase" class="text-link">Explore <i class="ri-arrow-right-up-line"></i></a>
+              </div>
+            </article>
+
+            <article class="collection-card card-tilt" data-accent="#c5ced8">
+              <figure>
+                <img src="assets/collections/watch2.jpg" alt="Silver Meridian watch concept" loading="lazy" />
+              </figure>
+              <div class="collection-card__body">
+                <p class="collection-card__kicker">Brushed alloy · Ice lume</p>
+                <h3>Silver Meridian</h3>
+                <p>
+                  A cooler expression with architectural lugs, satin bevels and instrument-grade clarity.
+                </p>
+                <a href="#showcase" class="text-link">Explore <i class="ri-arrow-right-up-line"></i></a>
+              </div>
+            </article>
+
+            <article class="collection-card card-tilt" data-accent="#e6c47a">
+              <figure>
+                <img src="assets/collections/watch3.jpg" alt="Golden Vector watch concept" loading="lazy" />
+              </figure>
+              <div class="collection-card__body">
+                <p class="collection-card__kicker">Champagne crystal · Gold accents</p>
+                <h3>Golden Vector</h3>
+                <p>
+                  Elevated warm-metal detailing balanced with open-worked geometry and a poised dial rhythm.
+                </p>
+                <a href="#showcase" class="text-link">Explore <i class="ri-arrow-right-up-line"></i></a>
+              </div>
+            </article>
+
+            <article class="collection-card card-tilt" data-accent="#9ff0ff">
+              <figure>
+                <img src="assets/collections/watch4.jpg" alt="Azure Pulse watch concept" loading="lazy" />
+              </figure>
+              <div class="collection-card__body">
+                <p class="collection-card__kicker">Ceramic frame · Electric indices</p>
+                <h3>Azure Pulse</h3>
+                <p>
+                  Sports-luxury energy translated into sharp contours, luminous edges and high-contrast depth.
+                </p>
+                <a href="#showcase" class="text-link">Explore <i class="ri-arrow-right-up-line"></i></a>
+              </div>
+            </article>
+
+            <article class="collection-card card-tilt" data-accent="#d1d1d1">
+              <figure>
+                <img src="assets/collections/watch5.jpg" alt="Monolith Carbon watch concept" loading="lazy" />
+              </figure>
+              <div class="collection-card__body">
+                <p class="collection-card__kicker">Forged carbon · Shadow lume</p>
+                <h3>Monolith Carbon</h3>
+                <p>
+                  Dark-layered surfaces, matte reflections and a brutalist presence softened by precision finishing.
+                </p>
+                <a href="#showcase" class="text-link">Explore <i class="ri-arrow-right-up-line"></i></a>
+              </div>
+            </article>
+
+            <article class="collection-card card-tilt" data-accent="#ffb77b">
+              <figure>
+                <img src="assets/collections/watch6.jpg" alt="Rose Eclipse watch concept" loading="lazy" />
+              </figure>
+              <div class="collection-card__body">
+                <p class="collection-card__kicker">Rose metal · Smoked bridges</p>
+                <h3>Rose Eclipse</h3>
+                <p>
+                  A warmer collector piece pairing satin rose highlights with a deep, shadowed movement core.
+                </p>
+                <a href="#showcase" class="text-link">Explore <i class="ri-arrow-right-up-line"></i></a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section story" id="story">
+        <div class="container story__grid">
+          <figure class="story__visual" data-aos="fade-right">
+            <img src="assets/story/story-visual.jpg" alt="Abstract skeleton watch mechanism illustration" loading="lazy" />
+          </figure>
+
+          <div class="story__content">
+            <p class="eyebrow">Brand story</p>
+            <h2 data-aos="fade-up">A design language built on motion, machining and scarcity</h2>
+            <p data-aos="fade-up" data-aos-delay="100">
+              Aurelian Noir is an original concept brand created for this assignment. Its narrative is
+              built around structural watchmaking, material experimentation and immersive digital
+              storytelling. The experience leans into luxury restraint: fewer words, richer surfaces,
+              stronger transitions.
+            </p>
+            <p data-aos="fade-up" data-aos-delay="180">
+              The homepage pairs editorial composition with technical cues — counters, product orbit
+              views, animated depth and spotlight motion — to simulate the polish of a real premium
+              watch launch page.
+            </p>
+
+            <div class="story__stats">
+              <article>
+                <strong class="counter" data-target="18">0</strong>
+                <span>Years of Excellence</span>
+              </article>
+              <article>
+                <strong class="counter" data-target="34">0</strong>
+                <span>Countries</span>
+              </article>
+              <article>
+                <strong class="counter" data-target="62">0</strong>
+                <span>Limited Editions</span>
+              </article>
+              <article>
+                <strong class="counter" data-target="1200">0</strong>
+                <span>Global Collectors</span>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section partners" id="partners">
+        <div class="container">
+          <div class="section-heading" data-aos="fade-up">
+            <div>
+              <p class="eyebrow">Featured partners</p>
+              <h2>Ambassadors of movement and mastery</h2>
+            </div>
+            <p>
+              Fictional collaborators and performance figures used to stage a luxury brand ecosystem
+              with floating cards, soft glow effects and circular portrait framing.
+            </p>
+          </div>
+
+          <div class="partners-grid">
+            <article class="partner-card floating-card" data-delay="0">
+              <div class="partner-card__image">
+                <img src="assets/partners/partner-1.svg" alt="Portrait illustration of ambassador Naomi Vale" loading="lazy" />
+              </div>
+              <h3>Naomi Vale</h3>
+              <p>Formula prototype driver</p>
+            </article>
+            <article class="partner-card floating-card" data-delay="0.2">
+              <div class="partner-card__image">
+                <img src="assets/partners/partner-2.svg" alt="Portrait illustration of ambassador Luca Miro" loading="lazy" />
+              </div>
+              <h3>Luca Miro</h3>
+              <p>Endurance athlete</p>
+            </article>
+            <article class="partner-card floating-card" data-delay="0.4">
+              <div class="partner-card__image">
+                <img src="assets/partners/partner-3.svg" alt="Portrait illustration of collaborator Selene Ardent" loading="lazy" />
+              </div>
+              <h3>Selene Ardent</h3>
+              <p>Architectural designer</p>
+            </article>
+            <article class="partner-card floating-card" data-delay="0.6">
+              <div class="partner-card__image">
+                <img src="assets/partners/partner-4.svg" alt="Portrait illustration of collaborator Kael Orion" loading="lazy" />
+              </div>
+              <h3>Kael Orion</h3>
+              <p>Contemporary composer</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section showcase" id="showcase">
+        <div class="container showcase__grid">
+          <div class="showcase-stage card-tilt" aria-hidden="true">
+            <div class="showcase-stage__glow"></div>
+            <div class="showcase-stage__ring"></div>
+            <div class="showcase-stage__hud">
+              <span>Interactive 360° simulation</span>
+              <span id="showcaseMetric">72 hour reserve</span>
+            </div>
+            <div class="showcase-stage__image-wrap">
+  <img
+    id="showcaseImage"
+    src="assets/showcase/showcase1.jpg"
+    alt="Featured watch"
+    loading="eager"
+    decoding="async"
+  />
+</div>
+
+            <label class="viewer-dial" for="viewerDial">
+              <span>Rotate</span>
+              <input id="viewerDial" type="range" min="-30" max="30" value="0" />
+            </label>
+          </div>
+
+          <div class="showcase-copy" aria-live="polite">
+            <p class="eyebrow">Watch showcase</p>
+            <h2 id="showcaseTitle">Obsidian Apex</h2>
+            <p class="showcase-copy__subtitle" id="showcaseSubtitle">
+              Skeleton tourbillon architecture with midnight titanium framework.
+            </p>
+            <p id="showcaseDescription">
+              Designed for immersive presentation, the showcase swaps product stories with a silky
+              GSAP transition, spotlight shift and interactive tilt to simulate a luxury product
+              configurator on a single-page homepage.
+            </p>
+
+            <ul class="showcase-specs" id="showcaseSpecs">
+              <li>72 hour power reserve</li>
+              <li>Grade 5 titanium bridgework</li>
+              <li>Dual-layer sapphire crystal</li>
+            </ul>
+
+            <div class="showcase-controls">
+              <button class="icon-btn showcase-nav" id="prevShowcase" type="button" aria-label="Previous watch">
+                <i class="ri-arrow-left-line"></i>
+              </button>
+              <button class="icon-btn showcase-nav" id="nextShowcase" type="button" aria-label="Next watch">
+                <i class="ri-arrow-right-line"></i>
+              </button>
+            </div>
+
+            <div class="showcase-thumbs" id="showcaseThumbs">
+  <button class="showcase-thumb is-active" data-index="0" type="button">
+    <img src="assets/showcase/showcase1.jpg" alt="Obsidian Apex thumbnail" loading="lazy" />
+    <span>Obsidian</span>
+  </button>
+  <button class="showcase-thumb" data-index="1" type="button">
+    <img src="assets/showcase/showcase2.jpg" alt="Silver Meridian thumbnail" loading="lazy" />
+    <span>Meridian</span>
+  </button>
+  <button class="showcase-thumb" data-index="2" type="button">
+    <img src="assets/showcase/showcase3.jpg" alt="Golden Vector thumbnail" loading="lazy" />
+    <span>Vector</span>
+  </button>
+  <button class="showcase-thumb" data-index="3" type="button">
+    <img src="assets/showcase/showcase4.jpg" alt="Azure Pulse thumbnail" loading="lazy" />
+    <span>Azure</span>
+  </button>
+</div>
+
+          </div>
+        </div>
+      </section>
+
+      <section class="section news" id="news">
+        <div class="container">
+          <div class="section-heading" data-aos="fade-up">
+            <div>
+              <p class="eyebrow">Latest news</p>
+              <h2>Journal entries from the atelier</h2>
+            </div>
+            <p>
+              Editorial-style cards keep the concept website feeling complete, with hover lift,
+              slide-up reveal and clear content hierarchy for news or product launches.
+            </p>
+          </div>
+
+          <div class="news-grid">
+            <article class="news-card" data-aos="fade-up" data-aos-delay="0">
+              <a href="#contact">
+                <figure>
+                  <img src="assets/news/news-1.svg" alt="Abstract watch detail editorial thumbnail" loading="lazy" />
+                </figure>
+                <div class="news-card__body">
+                  <p class="news-card__meta">May 12 · Atelier note</p>
+                  <h3>Behind the smoked sapphire dial architecture</h3>
+                  <span class="text-link">Read More <i class="ri-arrow-right-up-line"></i></span>
+                </div>
+              </a>
+            </article>
+            <article class="news-card" data-aos="fade-up" data-aos-delay="100">
+              <a href="#contact">
+                <figure>
+                  <img src="assets/news/news-2.svg" alt="Abstract collector event editorial thumbnail" loading="lazy" />
+                </figure>
+                <div class="news-card__body">
+                  <p class="news-card__meta">June 02 · Collector event</p>
+                  <h3>Private salon previews for the Monolith Carbon series</h3>
+                  <span class="text-link">Read More <i class="ri-arrow-right-up-line"></i></span>
+                </div>
+              </a>
+            </article>
+            <article class="news-card" data-aos="fade-up" data-aos-delay="200">
+              <a href="#contact">
+                <figure>
+                  <img src="assets/news/news-3.svg" alt="Abstract movement design editorial thumbnail" loading="lazy" />
+                </figure>
+                <div class="news-card__body">
+                  <p class="news-card__meta">June 18 · Design process</p>
+                  <h3>How cinematic UI motion amplifies premium product storytelling</h3>
+                  <span class="text-link">Read More <i class="ri-arrow-right-up-line"></i></span>
+                </div>
+              </a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section contact-strip">
+        <div class="container contact-strip__inner" data-aos="zoom-in">
+          <div>
+            <p class="eyebrow">Private appointments</p>
+            <h2>Reserve a digital concierge walkthrough</h2>
+          </div>
+          <a class="button button--primary" href="#contact">Request Contact</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer" id="contact">
+      <div class="container footer-grid">
+        <div>
+          <a class="logo footer-logo" href="#home" aria-label="Aurelian Noir home">
+            <img src="assets/branding/logo-mark.svg" alt="Aurelian Noir logo mark" />
+            <span>
+              <strong>Aurelian Noir</strong>
+              <small>Precision Beyond Time</small>
+            </span>
+          </a>
+          <p class="footer-copy">
+            Fictional luxury watch homepage concept designed for a frontend developer intern
+            assignment. All brand language and artwork in this repo are original for demo use.
+          </p>
+        </div>
+
+        <div>
+          <h3>Quick links</h3>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#story">Story</a></li>
+            <li><a href="#showcase">Showcase</a></li>
+            <li><a href="#news">News</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3>Collections</h3>
+          <ul>
+            <li><a href="#collection">Obsidian Apex</a></li>
+            <li><a href="#collection">Silver Meridian</a></li>
+            <li><a href="#collection">Golden Vector</a></li>
+            <li><a href="#collection">Monolith Carbon</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3>Newsletter</h3>
+          <form class="newsletter-form" id="newsletterForm">
+            <label class="sr-only" for="newsletterEmail">Email address</label>
+            <input id="newsletterEmail" type="email" placeholder="Your email address" required />
+            <button class="button button--primary" type="submit">Subscribe</button>
+          </form>
+          <p class="newsletter-feedback" id="newsletterFeedback" aria-live="polite"></p>
+          <div class="social-links" aria-label="Social links">
+            <a href="https://www.instagram.com/" target="_blank" rel="noreferrer" aria-label="Instagram">
+              <i class="ri-instagram-line"></i>
+            </a>
+            <a href="https://dribbble.com/" target="_blank" rel="noreferrer" aria-label="Dribbble">
+              <i class="ri-dribbble-line"></i>
+            </a>
+            <a href="https://www.behance.net/" target="_blank" rel="noreferrer" aria-label="Behance">
+              <i class="ri-behance-line"></i>
+            </a>
+            <a href="https://www.youtube.com/" target="_blank" rel="noreferrer" aria-label="YouTube">
+              <i class="ri-youtube-line"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="container footer-bottom">
+        <p>© 2026 Aurelian Noir. Crafted for demonstration and portfolio use.</p>
+        <a href="#top">Back to top</a>
+      </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

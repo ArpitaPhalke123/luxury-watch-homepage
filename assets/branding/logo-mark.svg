@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Aurelian Noir logo mark">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#f4ecd8"/>
+      <stop offset="45%" stop-color="#d7b26d"/>
+      <stop offset="100%" stop-color="#6e7076"/>
+    </linearGradient>
+  </defs>
+  <rect width="120" height="120" rx="34" fill="#09090b"/>
+  <circle cx="60" cy="60" r="34" fill="none" stroke="url(#g)" stroke-width="4"/>
+  <path d="M60 28 L72 60 L60 92 L48 60 Z" fill="none" stroke="url(#g)" stroke-width="5" stroke-linejoin="round"/>
+  <circle cx="60" cy="60" r="5" fill="#f6f7f8"/>
+</svg>
